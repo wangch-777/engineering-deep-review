@@ -1,0 +1,4 @@
+interface:
+  display_name: "工程深度审查与决策"
+  short_description: "Root cause, alternatives, history and engineering review"
+  default_prompt: "使用 $engineering-deep-review 对这个工程问题进行有证据的深度分析，并提出可验证的解决方案。"
