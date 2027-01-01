@@ -50,6 +50,11 @@ git clone https://github.com/wangch-777/engineering-deep-review.git "$HOME\.code
 区分交付慢与产品运行慢，给出有证据的改进方案。
 ```
 
+### 新增：证据验收与可重复评测
+
+- [证据、验收与预算](references/evidence-and-budget.md)：快速 / 聚焦 / 深度三档审查、证据账本、测试状态与停止规则。
+- [评测集](evals/README.md)：8个行为场景、20个双语触发样例，含预期结果、可检查断言与 A/B 操作流程；案例和标签已提供，**尚无独立模型 A/B 或真实触发准确率结果**。
+
 ### 文件结构
 
 ```text
@@ -59,7 +64,12 @@ engineering-deep-review/
 ├── references/
 │   ├── decision-and-causality.md
 │   ├── history-and-maintainability.md
-│   └── performance-and-retrospective.md
+│   ├── performance-and-retrospective.md
+│   └── evidence-and-budget.md
+├── evals/
+│   ├── evals.json
+│   ├── trigger-evals.json
+│   └── README.md
 ├── README.md
 └── LICENSE
 ```
@@ -81,6 +91,10 @@ Engineering Deep Review is a reusable skill for Codex and other AI coding assist
 Install the repository as a skill in your compatible coding environment, then invoke `$engineering-deep-review` for the specific analysis you need. See the Chinese quick start above for example clone commands.
 
 The skill is documentation-driven and does not run any external service by itself. It avoids forcing a full audit on every small change and does not grant permission to modify repositories, production data, or global settings.
+
+### Evidence, budget and evaluations
+
+Choose a quick, focused or deep review based on risk, evidence and the user's budget. The [evidence and acceptance guide](references/evidence-and-budget.md) provides traceable findings, test statuses and stop criteria. The [evaluation suite](evals/README.md) provides eight behavioral tests and twenty balanced bilingual trigger queries for reproducible comparisons; independent model A/B or live activation results are not yet reported.
 
 ## License
 

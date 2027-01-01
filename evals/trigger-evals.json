@@ -1,0 +1,82 @@
+[
+  {
+    "query": "账单匹配最近又出现1分钱的异常，但日志有0.1+0.2这种数；先从根因找证据，不要重写模块。",
+    "should_trigger": true
+  },
+  {
+    "query": "现在首页有十几个入口，用户还是找不到上传。PM又想加入口，帮我先挑战需求给三版方案。",
+    "should_trigger": true
+  },
+  {
+    "query": "我们准备把所有缓存移到Redis，先评估三阶影响和最强反例，看看该不该做。",
+    "should_trigger": true
+  },
+  {
+    "query": "把最近60天主分支的 PR 慢审查、CI 排队和性能回归分开分析，缺数据说清楚。",
+    "should_trigger": true
+  },
+  {
+    "query": "这季度有三次回滚和两次重复修复，分析共性根因，决定应该沉淀测试还是项目规则。",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the design history of the adapter before removing it; check whether old compatibility constraints still exist.",
+    "should_trigger": true
+  },
+  {
+    "query": "The p95 jumped from 200ms to 800ms after a release, but traffic doubled too. Find the cause and falsify alternatives.",
+    "should_trigger": true
+  },
+  {
+    "query": "Act like a strong engineer joining tomorrow; map the onboarding friction and propose changes that reduce real cognitive load.",
+    "should_trigger": true
+  },
+  {
+    "query": "Challenge the assumption that we need another database service; compare three feasible alternatives under our deployment constraints.",
+    "should_trigger": true
+  },
+  {
+    "query": "Group our last 30 days of regressions by failure mechanism and propose prevention with validation and rollback.",
+    "should_trigger": true
+  },
+  {
+    "query": "README 里 recieve 拼错了，改成 receive，其他别动。",
+    "should_trigger": false
+  },
+  {
+    "query": "把页面标题颜色改成 #334155，只改这一处，不需要设计复盘。",
+    "should_trigger": false
+  },
+  {
+    "query": "告诉我 git status 的输出是什么意思，不需要分析整个仓库。",
+    "should_trigger": false
+  },
+  {
+    "query": "按我给定的 JSON schema 新建一个空配置示例即可。",
+    "should_trigger": false
+  },
+  {
+    "query": "把当前报错英文原样翻译成中文，不需要找原因。",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename the sidebar button from Upload to Import; no broader UX review.",
+    "should_trigger": false
+  },
+  {
+    "query": "Show the exact git command to create a local feature branch; do not run it.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize these three PR titles in one sentence each; do not infer delays.",
+    "should_trigger": false
+  },
+  {
+    "query": "Format this existing Python snippet with standard indentation only.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert these cents into dollar strings; do not audit the accounting app.",
+    "should_trigger": false
+  }
+]
