@@ -1,6 +1,6 @@
 ---
 name: engineering-deep-review
-description: 对复杂软件缺陷、架构设计、产品取舍、性能问题、Git/PR 历史或重复返工做证据驱动的深度审查与修复。适用于用户要求第一性原理、三方案对比、反方论证、二三阶影响、架构溯源、接手成本、慢 PR 分析或事故复盘；不把简单明确的小改动强制升级为完整审计。
+description: 对复杂软件缺陷、架构设计、产品取舍、性能问题、Git/PR 历史或重复返工做证据驱动的深度审查与修复。适用于用户要求第一性原理、三方案对比、反方论证、二三阶影响、架构溯源、接手成本、慢 PR 分析或事故复盘；不把简单明确的小改动强制升级为完整审计。 Evidence-driven deep review and repair of complex software defects, architecture decisions, product trade-offs, performance issues, Git/PR history, and recurring rework. Use for first-principles root cause analysis, three meaningful alternatives, counterarguments, second- and third-order effects, architecture archaeology, developer onboarding cost, slow PR analysis, or incident retrospectives. Skip full audits for simple, well-defined changes.
 ---
 
 # 工程深度审查与决策
